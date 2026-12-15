@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧠 Data Structures & Algorithm Analysis
+# 📊 Data Science and Analytics
 ### Assignment Portfolio · 7th Semester · B.E. Computer Engineering
 
 ---
@@ -8,8 +8,8 @@
 ```
 ╔══════════════════════════════════════════════════════════════════╗
 ║                                                                  ║
-║        📚  DSAA  —  Design & Analysis of Algorithms             ║
-║        🏛️  Pulchowk Campus · IOE · Tribhuvan University          ║
+║        📊  DSAA  —  Data Science and Analytics                  ║
+║        🏛️  NCIT · Pokhara University · Balkumari, Lalitpur       ║
 ║                                                                  ║
 ╚══════════════════════════════════════════════════════════════════╝
 ```
@@ -18,6 +18,7 @@
 [![Semester](https://img.shields.io/badge/Semester-7th-FF6584?style=for-the-badge&logo=graduation-cap&logoColor=white)](.)
 [![Group](https://img.shields.io/badge/Group-Day-43B89C?style=for-the-badge&logo=sun&logoColor=white)](.)
 [![Department](https://img.shields.io/badge/Dept-BECE-F7B731?style=for-the-badge&logo=microchip&logoColor=white)](.)
+[![Subject](https://img.shields.io/badge/Subject-Data%20Science%20%26%20Analytics-E74C3C?style=for-the-badge&logo=databricks&logoColor=white)](.)
 
 </div>
 
@@ -34,8 +35,8 @@
 | 🏛️ **Program** | B.E. in Computer Engineering (BECE) |
 | 📅 **Semester** | 7th Semester |
 | 🌅 **Group** | Day |
-| 🏫 **Institution** | Pulchowk Campus, IOE, TU |
-| 📚 **Subject** | Data Structures & Algorithm Analysis (DSAA) |
+| 🏫 **Institution** | NCIT, Balkumari, Lalitpur |
+| 📚 **Subject** | Data Science and Analytics (DSAA) |
 
 </div>
 
@@ -46,22 +47,22 @@
 ```
 DSAA_Assignment/
 │
-├── 📄 assignment1.pdf   ──►  Assignment 01
-├── 📄 assignment1.docx  ──►  Assignment 01 (editable source)
+├── 📄 assignment1.pdf   ──►  KDD vs Data Mining
+├── 📄 assignment1.docx  ──►  KDD vs Data Mining (editable source)
 │
-├── 📄 assignment2.pdf   ──►  Assignment 02
-├── 📄 assignment2.docx  ──►  Assignment 02 (editable source)
+├── 📄 assignment2.pdf   ──►  Structured vs Unstructured Data
+├── 📄 assignment2.docx  ──►  Structured vs Unstructured Data (editable source)
 │
-├── 📄 assignment3.pdf   ──►  Assignment 03
-├── 📄 assignment3.docx  ──►  Assignment 03 (editable source)
+├── 📄 assignment3.pdf   ──►  Data Transformation
+├── 📄 assignment3.docx  ──►  Data Transformation (editable source)
 │
-├── 📄 assignment4.pdf   ──►  Assignment 04
-├── 📄 assignment5.pdf   ──►  Assignment 05
-├── 📄 assignment6.pdf   ──►  Assignment 06
-├── 📄 assignment7.pdf   ──►  Assignment 07
-├── 📄 assignment8.pdf   ──►  Assignment 08
-├── 📄 assignment9.pdf   ──►  Assignment 09
-├── 📄 assignment10.pdf  ──►  Assignment 10
+├── 📄 assignment4.pdf   ──►  Binomial vs Normal Distribution
+├── 📄 assignment5.pdf   ──►  Probability Density Function (PDF)
+├── 📄 assignment6.pdf   ──►  Point Biserial Correlation
+├── 📄 assignment7.pdf   ──►  ANOVA
+├── 📄 assignment8.pdf   ──►  Numerical — Chap 2 (Last 3–4 Pages)
+├── 📄 assignment9.pdf   ──►  Linear Regression
+├── 📄 assignment10.pdf  ──►  Numerical — Pg. 74, 75, 75
 │
 └── 📘 README.md         ──►  You are here!
 ```
@@ -72,18 +73,18 @@ DSAA_Assignment/
 
 <div align="center">
 
-| # | 📁 File | 📝 Format | 📦 Size | ✅ Status |
-|:---:|:---|:---:|:---:|:---:|
-| 01 | `assignment1.pdf` / `.docx` | PDF + DOCX | ~477 KB | ✅ Done |
-| 02 | `assignment2.pdf` / `.docx` | PDF + DOCX | ~591 KB | ✅ Done |
-| 03 | `assignment3.pdf` / `.docx` | PDF + DOCX | ~503 KB | ✅ Done |
-| 04 | `assignment4.pdf` | PDF | ~484 KB | ✅ Done |
-| 05 | `assignment5.pdf` | PDF | ~485 KB | ✅ Done |
-| 06 | `assignment6.pdf` | PDF | ~577 KB | ✅ Done |
-| 07 | `assignment7.pdf` | PDF | ~519 KB | ✅ Done |
-| 08 | `assignment8.pdf` | PDF | ~625 KB | ✅ Done |
-| 09 | `assignment9.pdf` | PDF | ~442 KB | ✅ Done |
-| 10 | `assignment10.pdf` | PDF | ~443 KB | ✅ Done |
+| # | 📁 File | 🗂️ Topic | 📝 Format | ✅ Status |
+|:---:|:---|:---|:---:|:---:|
+| 01 | `assignment1.pdf` / `.docx` | 🔍 KDD vs Data Mining | PDF + DOCX | ✅ Done |
+| 02 | `assignment2.pdf` / `.docx` | 🗃️ Structured vs Unstructured Data | PDF + DOCX | ✅ Done |
+| 03 | `assignment3.pdf` / `.docx` | 🔄 Data Transformation | PDF + DOCX | ✅ Done |
+| 04 | `assignment4.pdf` | 📉 Binomial vs Normal Distribution | PDF | ✅ Done |
+| 05 | `assignment5.pdf` | 📐 Probability Density Function (PDF) | PDF | ✅ Done |
+| 06 | `assignment6.pdf` | 🔗 Point Biserial Correlation | PDF | ✅ Done |
+| 07 | `assignment7.pdf` | 📊 ANOVA | PDF | ✅ Done |
+| 08 | `assignment8.pdf` | 🔢 Numerical — Chap 2 (Last 3–4 Pages) | PDF | ✅ Done |
+| 09 | `assignment9.pdf` | 📈 Linear Regression | PDF | ✅ Done |
+| 10 | `assignment10.pdf` | 🔢 Numerical — Pg. 74, 75, 75 | PDF | ✅ Done |
 
 </div>
 
@@ -92,170 +93,246 @@ DSAA_Assignment/
 ## 🧩 Core Topics Covered
 
 ```
-┌─────────────────────────────────────────────────────────────────────┐
-│                   📚  DSAA — Key Subject Areas                      │
-├──────────────────────┬──────────────────────────────────────────────┤
-│  🔢 Complexity       │  Big-O, Theta, Omega notation                │
-│  🌲 Trees            │  BST, AVL, Red-Black, B-Trees                │
-│  🔗 Graphs           │  BFS, DFS, Dijkstra, Bellman-Ford            │
-│  📊 Sorting          │  Merge, Quick, Heap, Radix Sort              │
-│  🔍 Searching        │  Binary Search, Hashing                      │
-│  💡 Greedy           │  Kruskal, Prim, Huffman Coding               │
-│  🧮 Dynamic Prog.    │  Knapsack, LCS, Matrix Chain                 │
-│  🔄 Divide & Conquer │  Strassen, FFT, Closest Pair                 │
-│  📐 NP Theory        │  NP-Complete, Reductions                     │
-│  📦 Data Structures  │  Stacks, Queues, Heaps, Hash Tables          │
-└──────────────────────┴──────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────┐
+│               📊  DSAA — Key Subject Areas                           │
+├───────────────────────────┬──────────────────────────────────────────┤
+│  🔍 KDD & Data Mining     │  Knowledge Discovery, Mining Process     │
+│  🗃️ Data Types            │  Structured vs Unstructured Data         │
+│  🔄 Preprocessing         │  Data Transformation, Cleaning, Scaling  │
+│  📉 Distributions         │  Binomial, Normal, Probability Concepts  │
+│  📐 PDF & Statistics      │  Probability Density Function            │
+│  🔗 Correlation           │  Point Biserial Correlation Coefficient  │
+│  📊 Hypothesis Testing    │  ANOVA — Analysis of Variance            │
+│  🔢 Numerical Methods     │  Textbook Chap 2 Numericals              │
+│  📈 Regression            │  Linear Regression, Prediction           │
+│  🧮 Applied Numericals    │  Pg. 74, 75, 75 — Textbook Problems      │
+└───────────────────────────┴──────────────────────────────────────────┘
 ```
 
 ---
 
-## 📈 Algorithm Complexity Cheat Sheet
+## 🗺️ Data Science Workflow
+
+```
+  📦 Raw Data
+       │
+       ▼
+  🔄 Data Collection & Integration
+       │
+       ▼
+  🧹 Data Preprocessing & Transformation
+  (Cleaning · Normalization · Encoding)
+       │
+       ▼
+  🔍 Exploratory Data Analysis (EDA)
+  (Distributions · Correlations · Visuals)
+       │
+       ▼
+  🤖 Modelling & Analysis
+  (Regression · ANOVA · Statistical Tests)
+       │
+       ▼
+  📊 Interpretation & Insights
+       │
+       ▼
+  📢 Communication & Reporting
+```
+
+---
+
+## 📘 Assignment Topic Summaries
+
+### 01 · 🔍 KDD vs Data Mining
+
+```
+  KDD (Knowledge Discovery in Databases)
+  ────────────────────────────────────────
+  KDD  ──►  Entire process of discovering useful knowledge from data
+  Data Mining  ──►  One step within KDD — pattern extraction
+
+  KDD Steps:
+  [Data] → [Selection] → [Preprocessing] → [Transformation]
+         → [Data Mining] → [Interpretation] → [Knowledge]
+```
+
+---
+
+### 02 · 🗃️ Structured vs Unstructured Data
 
 <div align="center">
 
-| 🏷️ Notation | 📖 Meaning | 🔍 Example |
-|:---:|:---|:---|
-| `O(1)` | ⚡ Constant time | Array access |
-| `O(log n)` | 🌲 Logarithmic | Binary search |
-| `O(n)` | 📏 Linear | Linear scan |
-| `O(n log n)` | ⚖️ Linearithmic | Merge sort |
-| `O(n²)` | 🐢 Quadratic | Bubble sort |
-| `O(2ⁿ)` | 💥 Exponential | Subset enumeration |
-| `O(n!)` | 🔥 Factorial | Permutations |
+| Feature | 🟩 Structured | 🟥 Unstructured |
+|:--|:---:|:---:|
+| 📐 Format | Fixed schema | No fixed schema |
+| 💾 Storage | Relational DB | Files, NoSQL |
+| 🔍 Searchability | Easy | Complex |
+| 📊 Examples | Tables, CSV | Images, Text, Video |
+| 🤖 Processing | SQL queries | ML / NLP needed |
+| 📦 Volume | ~20% of data | ~80% of data |
 
 </div>
 
 ---
 
-## 🗺️ Algorithm Design Paradigms
+### 03 · 🔄 Data Transformation
 
 ```
-                    🧠 Algorithm Design
-                           │
-       ┌───────────────────┼───────────────────┐
-       │                   │                   │
-  ✂️ Divide &        💰 Greedy          🧮 Dynamic
-   Conquer            Approach          Programming
-       │                   │                   │
-  ┌────┴────┐         ┌────┴────┐         ┌────┴────┐
-  │MergeSort│         │ Prim's  │         │Knapsack │
-  │QuickSort│         │Kruskal's│         │   LCS   │
-  │Strassen │         │Huffman  │         │Floyd-W  │
-  └─────────┘         └─────────┘         └─────────┘
+  Raw Data  ──►  Transformed Data
+  ────────────────────────────────────────────────────
+  📏 Normalization    →  Scale to [0, 1]
+  📐 Standardization  →  Mean=0, Std=1  (Z-score)
+  🔢 Encoding         →  Categorical → Numerical
+  📦 Aggregation      →  Summarize data
+  🔁 Discretization   →  Continuous → Discrete bins
+  ────────────────────────────────────────────────────
 ```
 
 ---
 
-## 🌐 Graph Algorithms at a Glance
-
-```
-  🔵 Source
-     │
-     ├──── BFS (Breadth-First) ──► Level-by-level exploration
-     │         🕸️ Uses: Queue         Best for: Shortest path (unweighted)
-     │
-     ├──── DFS (Depth-First) ────► Dive deep first, backtrack
-     │         🕸️ Uses: Stack         Best for: Topological sort, SCC
-     │
-     ├──── Dijkstra ─────────────► Greedy shortest path
-     │         🕸️ Uses: Min-Heap      Best for: Non-negative weights
-     │
-     ├──── Bellman-Ford ─────────► Relax edges |V|−1 times
-     │         🕸️ Uses: Edge list     Best for: Negative weights
-     │
-     └──── Floyd-Warshall ───────► All-pairs shortest path
-               🕸️ Uses: DP matrix     Best for: Dense graphs
-```
-
----
-
-## 🏗️ Data Structure Complexity Reference
+### 04 · 📉 Binomial vs Normal Distribution
 
 <div align="center">
 
-| 🏗️ Structure | ➕ Insert | 🔍 Search | 🗑️ Delete | 💾 Space |
-|:---:|:---:|:---:|:---:|:---:|
-| 📊 Array | O(n) | O(n) | O(n) | O(n) |
-| 🔗 Linked List | O(1) | O(n) | O(n) | O(n) |
-| 📚 Stack / Queue | O(1) | O(n) | O(1) | O(n) |
-| 🌲 BST (avg) | O(log n) | O(log n) | O(log n) | O(n) |
-| 🌳 AVL Tree | O(log n) | O(log n) | O(log n) | O(n) |
-| #️⃣ Hash Table | O(1) avg | O(1) avg | O(1) avg | O(n) |
-| ⛰️ Min/Max Heap | O(log n) | O(n) | O(log n) | O(n) |
+| Feature | 🎲 Binomial | 🔔 Normal |
+|:--|:---:|:---:|
+| 📐 Type | Discrete | Continuous |
+| 🔢 Parameters | n, p | μ, σ |
+| 🔔 Shape | Skewed / Symmetric | Bell curve |
+| 📊 Use Case | Yes/No outcomes | Natural phenomena |
+| 📏 Mean | n·p | μ |
+| 📐 Variance | n·p·(1−p) | σ² |
 
 </div>
 
 ---
 
-## 🔄 Sorting Algorithms Comparison
+### 05 · 📐 Probability Density Function (PDF)
+
+```
+  PDF — f(x)
+  ──────────────────────────────────────────────
+  • Describes the likelihood of a continuous
+    random variable taking a given value
+  • Area under the curve = 1
+  • P(a ≤ X ≤ b) = ∫[a to b] f(x) dx
+
+  🔔 Normal PDF:
+       f(x) = (1 / σ√2π) · e^(−(x−μ)²/2σ²)
+  ──────────────────────────────────────────────
+```
+
+---
+
+### 06 · 🔗 Point Biserial Correlation
+
+```
+  Point Biserial Correlation (r_pb)
+  ──────────────────────────────────────────────
+  • Measures correlation between a continuous
+    variable and a dichotomous (binary) variable
+  • Range: −1 to +1
+  • Formula:
+       r_pb = (M₁ − M₀) / S_t  ×  √(n₁·n₀ / n²)
+
+  Where:
+    M₁, M₀  = means of the two groups
+    S_t      = std dev of total scores
+    n₁, n₀  = sizes of each group
+  ──────────────────────────────────────────────
+```
+
+---
+
+### 07 · 📊 ANOVA — Analysis of Variance
+
+```
+  ANOVA
+  ──────────────────────────────────────────────
+  Purpose: Test if means of 3+ groups differ
+           significantly
+
+  One-Way ANOVA:
+  ┌─────────────┬──────────────┬─────────────┐
+  │   Source    │      SS      │     df      │
+  ├─────────────┼──────────────┼─────────────┤
+  │  Between    │   SS_B       │   k − 1     │
+  │  Within     │   SS_W       │   N − k     │
+  │  Total      │   SS_T       │   N − 1     │
+  └─────────────┴──────────────┴─────────────┘
+
+  F-statistic = MS_Between / MS_Within
+  Reject H₀ if F > F_critical
+  ──────────────────────────────────────────────
+```
+
+---
+
+### 08 & 10 · 🔢 Numerical Problems
+
+```
+  📖 Chapter 2 Numericals (Last 3–4 Pages)
+  📖 Textbook Pg. 74, 75, 75
+  ──────────────────────────────────────────────
+  Applied problems covering:
+  • Statistical calculations
+  • Distribution-based numericals
+  • Correlation and regression computations
+  ──────────────────────────────────────────────
+```
+
+---
+
+### 09 · 📈 Linear Regression
+
+```
+  Linear Regression
+  ──────────────────────────────────────────────
+  Model:   Ŷ = b₀ + b₁·X
+
+  b₁ = Σ(xᵢ − x̄)(yᵢ − ȳ) / Σ(xᵢ − x̄)²
+  b₀ = ȳ − b₁·x̄
+
+  Goal: Minimize Sum of Squared Errors (SSE)
+        SSE = Σ(yᵢ − Ŷᵢ)²
+
+  Evaluation:
+  • R²    →  Coefficient of Determination
+  • RMSE  →  Root Mean Squared Error
+  ──────────────────────────────────────────────
+```
+
+---
+
+## 📈 Key Statistical Concepts at a Glance
 
 <div align="center">
 
-| 🔀 Algorithm | ⏱️ Best | ⏱️ Average | ⏱️ Worst | 💾 Space | 🔁 Stable |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 🫧 Bubble Sort | O(n) | O(n²) | O(n²) | O(1) | ✅ |
-| 🃏 Insertion Sort | O(n) | O(n²) | O(n²) | O(1) | ✅ |
-| 📌 Selection Sort | O(n²) | O(n²) | O(n²) | O(1) | ❌ |
-| 🔀 Merge Sort | O(n log n) | O(n log n) | O(n log n) | O(n) | ✅ |
-| ⚡ Quick Sort | O(n log n) | O(n log n) | O(n²) | O(log n) | ❌ |
-| ⛰️ Heap Sort | O(n log n) | O(n log n) | O(n log n) | O(1) | ❌ |
-| 🪣 Radix Sort | O(nk) | O(nk) | O(nk) | O(n+k) | ✅ |
+| 📐 Concept | 🔍 Description | 🧪 Used In |
+|:---|:---|:---:|
+| 🔔 Normal Distribution | Bell-shaped, symmetric | Assign 04, 05 |
+| 🎲 Binomial Distribution | Discrete, yes/no trials | Assign 04 |
+| 📐 PDF | Density of continuous variable | Assign 05 |
+| 🔗 Correlation | Strength of relationship | Assign 06 |
+| 📊 ANOVA | Compare 3+ group means | Assign 07 |
+| 📈 Regression | Predict continuous outcome | Assign 09 |
+| 🔍 KDD | Full data discovery pipeline | Assign 01 |
+| 🔄 Transformation | Prepare data for analysis | Assign 03 |
 
 </div>
-
----
-
-## 🎯 Dynamic Programming — Classic Problems
-
-```
-  🧮 DP Problem Gallery
-  ─────────────────────────────────────────────────────
-  🎒 0/1 Knapsack       →  Include or exclude items
-  📏 LCS                →  Longest Common Subsequence
-  🔗 LIS                →  Longest Increasing Subsequence
-  🔢 Matrix Chain Mult  →  Optimal parenthesization
-  🪙 Coin Change        →  Minimum coins for target
-  📐 Edit Distance      →  Levenshtein distance
-  🛤️ All-Pairs SP       →  Floyd-Warshall
-  ─────────────────────────────────────────────────────
-  Hallmark: Overlapping subproblems + Optimal substructure
-```
-
----
-
-## 🧪 NP-Completeness Landscape
-
-```
-         🌐 Complexity Classes
-         ┌──────────────────────────┐
-         │          NP-Hard         │
-         │   ┌──────────────────┐   │
-         │   │   NP-Complete    │   │
-         │   │  ┌────────────┐  │   │
-         │   │  │     NP     │  │   │
-         │   │  │  ┌──────┐  │  │   │
-         │   │  │  │  P   │  │  │   │
-         │   │  │  └──────┘  │  │   │
-         │   │  └────────────┘  │   │
-         │   └──────────────────┘   │
-         └──────────────────────────┘
-
-  🔴 NP-Complete examples: SAT, TSP, Vertex Cover, Clique
-  🟡 P examples: Sorting, Shortest Path, MST
-```
 
 ---
 
 ## 📌 Quick Notes
 
-> 💡 **Tip:** Always analyze both **time** and **space** complexity for any algorithm.
+> 💡 **KDD ≠ Data Mining** — Data Mining is just one step inside the broader KDD process.
 
-> ⚠️ **Watch out:** Worst-case ≠ average-case. Quick Sort is `O(n²)` worst but `O(n log n)` on average.
+> ⚠️ **ANOVA tests means, not variances** — despite the name "Analysis of Variance."
 
-> 🧠 **Remember:** A greedy algorithm is correct only if it satisfies the **greedy-choice property** and **optimal substructure**.
+> 🧠 **Linear Regression assumes** linearity, independence, homoscedasticity, and normal residuals.
 
-> 🔁 **DP vs Greedy:** DP explores all subproblems; Greedy makes one locally optimal choice per step.
+> 🔗 **Point Biserial** is a special case of Pearson correlation — used when one variable is binary.
+
+> 📉 **Normal Distribution** is the limit of Binomial when n is large and p ≈ 0.5.
 
 ---
 
@@ -269,7 +346,7 @@ DSAA_Assignment/
 ║  🎓  Roll No. : 231339                               ║
 ║  🏛️  B.E. Computer Engineering — 7th Semester        ║
 ║  🌅  Group : Day                                     ║
-║  📍  Pulchowk Campus, IOE, TU — Nepal                ║
+║  📍  NCIT, Balkumari, Lalitpur — Nepal               ║
 ╚══════════════════════════════════════════════════════╝
 ```
 
@@ -279,7 +356,7 @@ DSAA_Assignment/
 
 <div align="center">
 
-*📚 All assignments are submitted as part of the DSAA course — 7th Semester, BECE, Pulchowk Campus.*
+*📚 All assignments are submitted as part of the DSAA course — 7th Semester, BECE, NCIT.*
 
 **Made with 🧠 · Powered by ☕ · Submitted with ❤️**
 
